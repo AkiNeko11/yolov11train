@@ -44,6 +44,7 @@ env/
 # YOLOv11 训练相关
 runs/
 wandb/
+models/
 *.pt
 *.onnx
 *.engine
