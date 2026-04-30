@@ -1,4 +1,22 @@
 train: dataset/images/train
 val: dataset/images/val
-nc: 2
-names: ['CT','T']
+nc: 18
+names:
+  - rice
+  - shrimpcake
+  - egg_custard
+  - fried_chicken
+  - tomato_and_egg_soup
+  - pumpkin
+  - braised_pork
+  - garlic_broccoli
+  - braised_duck
+  - lion_head_meatball
+  - cauliflower_with_pork
+  - garlic_tofu
+  - steamed_sausage
+  - scrambled_egg_with_tomato
+  - beef_with_green_pepper
+  - tofu_with_green_pepper
+  - green_vegetable
+  - hangzhou_cabbage

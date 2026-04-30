@@ -8,7 +8,7 @@ from ultralytics import YOLO
 
 # ============ 预测参数配置 ============
 MODEL = "runs/detect/train/weights/best.pt"
-SOURCE = "crops_new/test"
+SOURCE = "yolosege/3"
 CONF = 0.5
 # =====================================
 
